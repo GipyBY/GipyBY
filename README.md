@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">🖥FiveM Bypass Developer🖥</h1>
 
-<!--
-**GipyBY/GipyBY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  	Anti-detection methods | Weekly Updates | Full Setup | Private Support
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 What I Offer
+
+✅ Custom FiveM Cheats  
+✅ Full Anti-Detection Methosd  
+✅ Performance optimization                               
+✅ Custom configurations                                       
+✅ Support 24/7                    
+
+---
+
+### 🧠 Experience
+
+- 2+ years of experience in FiveM   
+- 100% private & professional work
+
+---
+
+### 📬 Contact Me
+
+💬 DM me on Discord for pricing :
+
+**Discord Username:** `perrogypi`  
+**Discord ID:** `1246753388977193033`
+
+*Available 24/7*
+
+---
+
+### ⚠️ Note
+
+> 🚫 I do **not** promote any bypass or cheats that go against FiveM/CFX terms of service.  
+> This service is strictly for development, support, and optimization.
+
+---
