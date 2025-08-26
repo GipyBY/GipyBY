@@ -27,8 +27,8 @@
 
 💬 DM me on Discord for pricing :
 
-**Discord Username:** `perrogypi`  
-**Discord ID:** `1246753388977193033`
+**Discord Username:** `gipyngg`  
+**Discord ID:** `1409691138629046322`
 
 *Available 24/7*
 
