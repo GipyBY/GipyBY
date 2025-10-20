@@ -27,8 +27,8 @@
 
 💬 DM me on Discord for pricing :
 
-**Discord Username:** `gipyngg`  
-**Discord ID:** `1409691138629046322`
+**Discord Username:** `_vasyaa_`  
+**Discord ID:** `882217215573778432`
 
 *Available 24/7*
 
